@@ -37,7 +37,7 @@ export default {
     ctaMenu: 'Explorar cardápio',
     ctaContact: 'Falar com a barraca',
     imageAlt:
-      'Cesta com pastéis dourados e salgados brasileiros servidos sobre mesa de madeira à beira da praia',
+      'Cesta com pastéis dourados e salgados brasileiros servidos sobre mesa de madeira à beira do rio',
   },
   catalog: {
     eyebrow: 'Cardápio Digital',
@@ -60,11 +60,11 @@ export default {
   },
   about: {
     eyebrow: 'Sobre o Atendimento',
-    title: 'Praticidade à beira-mar em três idiomas',
+    title: 'Praticidade à beira do rio em três idiomas',
     description:
-      'A Barraca do Junior reúne a tradição dos pastéis e salgados na praia com um cardápio digital pensado para funcionar como aplicativo no seu celular.',
+      'A Barraca do Junior reúne a tradição dos pastéis e salgados na praia de rio com um cardápio digital pensado para funcionar como aplicativo no seu celular.',
     highlights: {
-      beachTitle: 'Clima de praia e agilidade',
+      beachTitle: 'Clima de praia de rio e agilidade',
       beachBody:
         'Visual limpo, alto contraste para leitura ao ar livre e navegação confortável com uma só mão.',
       multilingualTitle: 'Atendimento sem barreiras',

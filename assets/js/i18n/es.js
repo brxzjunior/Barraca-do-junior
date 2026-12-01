@@ -37,7 +37,7 @@ export default {
     ctaMenu: 'Explorar menú',
     ctaContact: 'Contactar puesto',
     imageAlt:
-      'Cesta con pasteles dorados y salgados brasileños sobre una mesa de madera frente al mar',
+      'Cesta con pasteles dorados y salgados brasileños sobre una mesa de madera frente al río',
   },
   catalog: {
     eyebrow: 'Menú Digital',
@@ -60,9 +60,9 @@ export default {
   },
   about: {
     eyebrow: 'Sobre la Atención',
-    title: 'Practicidad frente al mar en tres idiomas',
+    title: 'Practicidad frente al río en tres idiomas',
     description:
-      'Barraca do Junior combina los tradicionales pasteles y salgados de playa con un menú digital diseñado para funcionar como una aplicación en tu teléfono.',
+      'Barraca do Junior combina los tradicionales pasteles y salgados en la playa de río con un menú digital diseñado para funcionar como una aplicación en tu teléfono.',
     highlights: {
       beachTitle: 'Claridad bajo el sol',
       beachBody:

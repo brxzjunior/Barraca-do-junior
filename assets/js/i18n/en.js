@@ -37,7 +37,7 @@ export default {
     ctaMenu: 'Explore menu',
     ctaContact: 'Contact stand',
     imageAlt:
-      'Basket of golden crispy Brazilian pastéis and savory coxinhas on a sunlit wooden beach table',
+      'Basket of golden crispy Brazilian pastéis and savory coxinhas on a sunlit wooden table by the river beach',
   },
   catalog: {
     eyebrow: 'Digital Menu',
@@ -60,11 +60,11 @@ export default {
   },
   about: {
     eyebrow: 'About Our Service',
-    title: 'Beachside convenience in three languages',
+    title: 'Riverside convenience in three languages',
     description:
-      'Barraca do Junior brings together classic beach pastéis and Brazilian savory snacks with a digital menu designed to feel like a mobile app.',
+      'Barraca do Junior brings together classic river-beach pastéis and Brazilian savory snacks with a digital menu designed to feel like a mobile app.',
     highlights: {
-      beachTitle: 'Beach-ready clarity',
+      beachTitle: 'River-beach clarity',
       beachBody:
         'Clean light surfaces, high contrast for outdoor sunlight reading, and comfortable one-handed navigation.',
       multilingualTitle: 'No language barriers',

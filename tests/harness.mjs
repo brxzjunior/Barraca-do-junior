@@ -90,16 +90,16 @@ async function runHarness() {
       assert.equal(contactVisible, false, 'Secondary contact CTA must stay hidden until real contact exists');
 
       // 6. Test multilingual switcher without page reload (pt-BR -> en -> es)
-      let reloaded = false;
-      page.once('load', () => {
-        reloaded = true;
+      await page.evaluate(() => {
+        window.__noReloadMarker = 'alive';
       });
 
       await page.locator('header [data-lang-option="en"]').click();
       await page.waitForFunction(() => document.documentElement.lang === 'en');
       const h1En = await page.locator('h1').textContent();
       assert.ok(h1En.includes('pastéis'), `Expected English hero title, got: ${h1En}`);
-      assert.equal(reloaded, false, 'Language switch must not reload the page');
+      const markerAfterSwitch = await page.evaluate(() => window.__noReloadMarker);
+      assert.equal(markerAfterSwitch, 'alive', 'Language switch must not reload the page');
 
       const overflowEn = await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,
