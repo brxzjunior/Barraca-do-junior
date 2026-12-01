@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Barraca do Junior">
+  <rect width="64" height="64" rx="16" fill="#0F4C5C"/>
+  <path d="M12 45C17 41 23 41 28 45C33 49 39 49 44 45C47.5 42.2 50.5 42 52 43.2" stroke="#5EEAD4" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="20" y="15" width="24" height="19" rx="4" transform="rotate(-7 20 15)" fill="#F59E0B" stroke="#FEF3C7" stroke-width="2.2"/>
+  <path d="M24 22.5L39 20.6" stroke="#9A3412" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 3"/>
+</svg>

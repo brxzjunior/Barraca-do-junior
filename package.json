@@ -1,0 +1,25 @@
+{
+  "name": "barraca-do-junior",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cardápio digital mobile-first e multilíngue da Barraca do Junior — pastéis e salgados na praia.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brxzjunior/Barraca-do-junior.git"
+  },
+  "homepage": "https://github.com/brxzjunior/Barraca-do-junior#readme",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./assets/css/input.css -o ./assets/css/tailwind.css --minify",
+    "watch:css": "npx @tailwindcss/cli -i ./assets/css/input.css -o ./assets/css/tailwind.css --watch",
+    "test:evals": "node ./tests/evals.mjs",
+    "test:harness": "node ./tests/harness.mjs",
+    "test": "npm run test:evals && npm run test:harness",
+    "preview": "node ./scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "playwright": "^1.59.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

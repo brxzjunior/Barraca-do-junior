@@ -1,0 +1,69 @@
+:root {
+  /* ==========================================================================
+     60% Base Neutra — Fundos claros e superfícies limpas (leitura ao sol)
+     ========================================================================== */
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F8FAFC;
+  --color-bg-warm: #FFFBF5;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-glass: rgba(255, 255, 255, 0.88);
+  --color-border-subtle: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-muted: #64748B;
+  --color-text-inverse: #FFFFFF;
+
+  /* ==========================================================================
+     30% Estrutura Secundária — Identidade institucional e clima praiano
+     ========================================================================== */
+  --color-brand: #0F4C5C;
+  --color-brand-hover: #0A3642;
+  --color-brand-soft: #E6F4F6;
+  --color-brand-border: #BAE6FD;
+  --color-brand-glow: rgba(15, 76, 92, 0.14);
+
+  /* ==========================================================================
+     10% Ação e Destaque — Conversão, CTAs, preços e estados ativos
+     ========================================================================== */
+  --color-accent: #C2410C;
+  --color-accent-hover: #9A3412;
+  --color-accent-soft: #FFF3EB;
+  --color-accent-gold: #F59E0B;
+  --color-accent-ring: rgba(194, 65, 12, 0.35);
+
+  /* Estados semânticos */
+  --color-success: #047857;
+  --color-success-soft: #ECFDF5;
+  --color-info: #0369A1;
+  --color-info-soft: #F0F9FF;
+
+  /* ==========================================================================
+     Tipografia e Escala
+     ========================================================================== */
+  --font-heading: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* ==========================================================================
+     Layout, Elevação e Z-Index
+     ========================================================================== */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 2px 10px -2px rgba(15, 23, 42, 0.06), 0 1px 3px 0 rgba(15, 23, 42, 0.04);
+  --shadow-elevated: 0 12px 28px -8px rgba(15, 76, 92, 0.14), 0 4px 10px -4px rgba(15, 23, 42, 0.06);
+  --shadow-header: 0 4px 20px -4px rgba(15, 23, 42, 0.08);
+
+  --z-base: 1;
+  --z-header: 40;
+  --z-progress: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+
+  /* Safe areas iOS / Android */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
