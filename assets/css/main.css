@@ -22,13 +22,28 @@ body {
   line-height: 1.6;
   color: var(--color-text-primary);
   background-color: var(--color-bg-secondary);
+  background-image:
+    radial-gradient(48rem 26rem at 100% -4%, rgba(94, 234, 212, 0.16), transparent 62%),
+    radial-gradient(42rem 24rem at -8% 18%, rgba(245, 158, 11, 0.11), transparent 62%);
+  background-repeat: no-repeat;
   overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: rgba(15, 76, 92, 0.12);
 }
 
 h1, h2, h3, h4, .font-heading {
   font-family: var(--font-heading);
   text-wrap: balance;
+  letter-spacing: -0.015em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::selection {
+  background-color: var(--color-sea-soft);
+  color: var(--color-brand-deep);
 }
 
 .tabular-nums {
@@ -58,12 +73,13 @@ h1, h2, h3, h4, .font-heading {
 
 :focus-visible {
   outline: 2px solid var(--color-accent);
-  outline-offset: 2px;
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
 }
 
 section[id],
 div[id] {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 7rem;
 }
 
 /* ==========================================================================
@@ -74,23 +90,33 @@ div[id] {
   top: 0;
   z-index: var(--z-header);
   padding-top: var(--safe-top);
-  background-color: var(--color-bg-primary);
-  border-bottom: 1px solid var(--color-border-subtle);
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px) saturate(1.6);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  border-bottom: 1px solid rgba(231, 226, 217, 0.9);
   transition: background-color 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
 }
 
 .site-header.is-scrolled {
-  background-color: var(--color-surface-glass);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background-color: rgba(255, 255, 255, 0.94);
+  border-bottom-color: transparent;
   box-shadow: var(--shadow-header);
+}
+
+.brand-mark {
+  box-shadow: 0 6px 14px -6px var(--color-brand-glow);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+a:hover > .brand-mark {
+  transform: rotate(-6deg) scale(1.06);
 }
 
 .scroll-progress-track {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 0;
+  bottom: -1px;
   height: 3px;
   background-color: transparent;
   pointer-events: none;
@@ -100,9 +126,60 @@ div[id] {
 .scroll-progress-bar {
   height: 100%;
   width: 0%;
-  background-color: var(--color-accent);
+  background-image: linear-gradient(90deg, var(--color-accent), var(--color-accent-gold));
+  border-radius: 0 var(--radius-pill) var(--radius-pill) 0;
   transform-origin: left center;
   transition: width 80ms linear;
+}
+
+/* Navegação desktop (pílulas) */
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  touch-action: manipulation;
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.nav-link:hover {
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+}
+
+.nav-link[aria-current] {
+  background-color: var(--color-brand);
+  color: var(--color-text-inverse);
+  box-shadow: var(--shadow-glow-brand);
+}
+
+/* Navegação mobile (segmentos) */
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 44px;
+  border-radius: var(--radius-md);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  touch-action: manipulation;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.mobile-nav-link:active {
+  background-color: var(--color-brand-soft);
+}
+
+.mobile-nav-link[aria-current] {
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  font-weight: 700;
 }
 
 /* ==========================================================================
@@ -120,24 +197,36 @@ div[id] {
   justify-content: center;
   gap: 0.5rem;
   min-height: 48px;
-  padding: 0.75rem 1.375rem;
-  border-radius: var(--radius-md);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-pill);
+  background-image: var(--gradient-accent);
   background-color: var(--color-accent);
   color: var(--color-text-inverse);
   font-weight: 700;
   font-size: 1rem;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+  box-shadow: var(--shadow-glow-accent), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms ease, filter 200ms ease;
 }
 
 .btn-primary:hover {
-  background-color: var(--color-accent-hover);
-  box-shadow: 0 8px 20px -6px var(--color-accent-ring);
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 16px 30px -10px var(--color-accent-ring), inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
 .btn-primary:active {
-  transform: translateY(1px);
+  transform: translateY(0) scale(0.98);
+  filter: brightness(0.96);
+}
+
+.btn-primary svg {
+  transition: transform 200ms ease;
+}
+
+.btn-primary:hover svg {
+  transform: translateX(3px);
 }
 
 .btn-secondary {
@@ -146,20 +235,43 @@ div[id] {
   justify-content: center;
   gap: 0.5rem;
   min-height: 48px;
-  padding: 0.75rem 1.25rem;
-  border-radius: var(--radius-md);
+  padding: 0.75rem 1.375rem;
+  border-radius: var(--radius-pill);
   background-color: var(--color-bg-primary);
   color: var(--color-brand);
-  border: 1.5px solid var(--color-brand);
-  font-weight: 600;
+  border: 1.5px solid var(--color-brand-border);
+  font-weight: 700;
   font-size: 1rem;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, transform 200ms ease;
 }
 
 .btn-secondary:hover {
   background-color: var(--color-brand-soft);
+  border-color: var(--color-brand);
+  transform: translateY(-1px);
+}
+
+.btn-secondary:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-compact {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+}
+
+/* Seletor de idioma em segmento */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(15, 76, 92, 0.06);
+  border: 1px solid var(--color-border-subtle);
 }
 
 .lang-btn {
@@ -170,57 +282,127 @@ div[id] {
   min-height: 44px;
   min-width: 44px;
   padding: 0.375rem 0.625rem;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   border: 1px solid transparent;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
   color: var(--color-text-secondary);
   background-color: transparent;
   cursor: pointer;
   touch-action: manipulation;
-  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+  transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
 }
 
 .lang-btn:hover {
-  background-color: var(--color-bg-secondary);
+  background-color: rgba(255, 255, 255, 0.9);
   color: var(--color-text-primary);
 }
 
 .lang-btn[aria-pressed="true"] {
   background-color: var(--color-brand);
   color: var(--color-text-inverse);
-  border-color: var(--color-brand);
+  box-shadow: var(--shadow-glow-brand);
+}
+
+/* Variante do seletor sobre fundo escuro (rodapé) */
+.lang-switch--dark {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.lang-switch--dark .lang-btn {
+  color: #CFE6EA;
+}
+
+.lang-switch--dark .lang-btn:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+}
+
+.lang-switch--dark .lang-btn[aria-pressed="true"] {
+  background-color: #FFFFFF;
+  color: var(--color-brand);
+  box-shadow: none;
 }
 
 /* ==========================================================================
-   Cards & Overlay Gastronômico
+   Hero, Cards & Overlay Gastronômico
    ========================================================================== */
+.hero-card {
+  isolation: isolate;
+  box-shadow: var(--shadow-elevated);
+}
+
+.hero-img {
+  transform: scale(1.05);
+  animation: hero-settle 1600ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes hero-settle {
+  to {
+    transform: scale(1);
+  }
+}
+
 .hero-overlay {
+  /* Mobile: a foto fica no topo e o degradê a funde com o fundo verde-rio do card */
   background: linear-gradient(
     180deg,
-    rgba(9, 52, 66, 0.45) 0%,
-    rgba(9, 52, 66, 0.72) 55%,
-    rgba(15, 23, 42, 0.90) 100%
+    rgba(7, 43, 54, 0.14) 0%,
+    rgba(7, 43, 54, 0) 34%,
+    rgba(7, 43, 54, 0.82) 84%,
+    #072B36 100%
   );
 }
 
 @media (min-width: 768px) {
   .hero-overlay {
-    background: linear-gradient(
-      90deg,
-      rgba(9, 52, 66, 0.92) 0%,
-      rgba(9, 52, 66, 0.78) 52%,
-      rgba(9, 52, 66, 0.32) 100%
-    );
+    background:
+      radial-gradient(50% 60% at 96% 112%, rgba(245, 158, 11, 0.28), transparent 70%),
+      linear-gradient(
+        96deg,
+        rgba(7, 43, 54, 0.95) 0%,
+        rgba(7, 43, 54, 0.8) 44%,
+        rgba(7, 43, 54, 0.1) 100%
+      );
+  }
+}
+
+.glass-chip {
+  background-color: rgba(7, 43, 54, 0.38);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  color: #FFFFFF;
+}
+
+.hero-rise > * {
+  animation: rise 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-rise > *:nth-child(2) { animation-delay: 80ms; }
+.hero-rise > *:nth-child(3) { animation-delay: 160ms; }
+.hero-rise > *:nth-child(4) { animation-delay: 240ms; }
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
 .app-card {
+  position: relative;
   background-color: var(--color-surface-elevated);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
-  transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+  transition: border-color 220ms ease, box-shadow 220ms ease, transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .app-card-interactive {
@@ -228,8 +410,185 @@ div[id] {
 }
 
 .app-card-interactive:hover {
-  border-color: var(--color-border-strong);
+  border-color: var(--color-brand-border);
   box-shadow: var(--shadow-elevated);
+  transform: translateY(-4px);
+}
+
+.app-card-interactive img {
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.app-card-interactive:hover img {
+  transform: scale(1.06);
+}
+
+/* Cards de destaque (seção Sobre) */
+.feature-card {
+  overflow: hidden;
+}
+
+.feature-card::after {
+  content: "";
+  position: absolute;
+  right: -3rem;
+  top: -3rem;
+  width: 9rem;
+  height: 9rem;
+  border-radius: var(--radius-pill);
+  background: radial-gradient(circle, var(--color-sea-soft), transparent 70%);
+  opacity: 0;
+  transition: opacity 300ms ease;
+  pointer-events: none;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-elevated);
+  border-color: var(--color-brand-border);
+}
+
+.feature-card:hover::after {
+  opacity: 0.9;
+}
+
+.card-index {
+  position: absolute;
+  right: 1.25rem;
+  top: 0.75rem;
+  font-family: var(--font-heading);
+  font-size: 3.25rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(15, 76, 92, 0.07);
+  pointer-events: none;
+  user-select: none;
+}
+
+.icon-tile {
+  display: inline-grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: var(--radius-md);
+  color: var(--color-text-inverse);
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.icon-tile--brand {
+  background-image: var(--gradient-brand);
+  box-shadow: var(--shadow-glow-brand);
+}
+
+.icon-tile--accent {
+  background-image: var(--gradient-accent);
+  box-shadow: var(--shadow-glow-accent);
+}
+
+.feature-card:hover .icon-tile {
+  transform: rotate(-6deg) scale(1.08);
+}
+
+/* Rótulo de seção e preço */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-brand);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 1.75rem;
+  height: 3px;
+  border-radius: var(--radius-pill);
+  background-image: linear-gradient(90deg, var(--color-accent), var(--color-accent-gold));
+}
+
+.price-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-hover);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* Estado vazio do cardápio */
+.empty-state {
+  position: relative;
+  overflow: hidden;
+  border: 2px dashed var(--color-brand-border);
+  background-image: linear-gradient(135deg, #FFFFFF 0%, var(--color-bg-cool) 100%);
+  box-shadow: none;
+}
+
+.empty-state::before {
+  content: "";
+  position: absolute;
+  right: -4rem;
+  bottom: -5rem;
+  width: 15rem;
+  height: 15rem;
+  border-radius: var(--radius-pill);
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.18), transparent 70%);
+  pointer-events: none;
+}
+
+/* Banner de topo do catálogo */
+.page-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-image: var(--gradient-brand);
+  box-shadow: var(--shadow-elevated);
+}
+
+.page-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(40% 70% at 100% 0%, rgba(94, 234, 212, 0.28), transparent 70%),
+    radial-gradient(35% 60% at 0% 100%, rgba(245, 158, 11, 0.2), transparent 70%);
+}
+
+/* Faixa da seção Sobre */
+.about-band {
+  position: relative;
+  background-image: linear-gradient(180deg, transparent 0%, var(--color-bg-cool) 18%, var(--color-bg-cool) 100%);
+}
+
+/* ==========================================================================
+   Rodapé
+   ========================================================================== */
+.site-footer {
+  position: relative;
+  background-image: var(--gradient-footer);
+  color: #CFE6EA;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #CFE6EA;
+  touch-action: manipulation;
+  transition: color 160ms ease;
+}
+
+.footer-link:hover {
+  color: #FFFFFF;
 }
 
 /* ==========================================================================
@@ -239,9 +598,32 @@ div[id] {
   position: fixed;
   inset: 0;
   z-index: var(--z-modal);
-  background-color: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur(4px);
+  background-color: rgba(7, 43, 54, 0.6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   overscroll-behavior: contain;
+  animation: fade-in 220ms ease both;
+}
+
+.modal-panel {
+  padding-bottom: calc(1.5rem + var(--safe-bottom));
+  animation: sheet-up 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 /* ==========================================================================
@@ -249,14 +631,25 @@ div[id] {
    ========================================================================== */
 .reveal-section {
   opacity: 0.85;
-  transform: translateY(12px);
-  transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(16px);
+  transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1), transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reveal-section.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* Entrada escalonada dos filhos diretos (sem JS, o conteúdo já fica visível) */
+.reveal-section.is-visible .stagger > * {
+  animation: rise 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal-section.is-visible .stagger > *:nth-child(2) { animation-delay: 90ms; }
+.reveal-section.is-visible .stagger > *:nth-child(3) { animation-delay: 180ms; }
+.reveal-section.is-visible .stagger > *:nth-child(4) { animation-delay: 270ms; }
+.reveal-section.is-visible .stagger > *:nth-child(5) { animation-delay: 360ms; }
+.reveal-section.is-visible .stagger > *:nth-child(6) { animation-delay: 450ms; }
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -271,8 +664,26 @@ div[id] {
     transition-duration: 0.01ms !important;
   }
 
+  .hero-img {
+    transform: none;
+  }
+
   .reveal-section {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* ==========================================================================
+   Botão "Instalar app" do header: só aparece em telas >= 640px
+   (o atributo [hidden] continua mandando até o JS liberar o botão)
+   ========================================================================== */
+.install-header-btn {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .install-header-btn {
+    display: inline-flex;
   }
 }

@@ -50,7 +50,7 @@
     <div
       id="lang-suggestion-banner"
       hidden
-      class="bg-[#0A3642] text-white px-4 py-2.5 text-sm border-b border-white/15"
+      class="bg-brand-deep text-white px-4 py-2.5 text-sm border-b border-white/15"
       role="region"
       aria-live="polite"
     >
@@ -60,12 +60,12 @@
           <button
             type="button"
             data-lang-hint-accept
-            class="touch-target px-3 py-1.5 rounded-lg bg-[#C2410C] hover:bg-[#9A3412] text-white font-semibold text-xs sm:text-sm cursor-pointer transition-colors"
+            class="touch-target px-4 py-1.5 rounded-full bg-accent hover:bg-accent-hover text-white font-bold text-xs sm:text-sm cursor-pointer transition-colors"
           ></button>
           <button
             type="button"
             data-lang-hint-dismiss
-            class="touch-target px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white font-medium text-xs sm:text-sm cursor-pointer transition-colors"
+            class="touch-target px-4 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-white font-medium text-xs sm:text-sm cursor-pointer transition-colors"
           ></button>
         </div>
       </div>
@@ -76,19 +76,19 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
         <a
           href="/index.html"
-          class="inline-flex items-center gap-2.5 min-h-[44px] min-w-0 rounded-lg focus-visible:outline-2"
+          class="inline-flex items-center gap-2.5 min-h-[44px] min-w-0 rounded-full"
         >
           <img
             src="/assets/icons/favicon.svg"
             alt=""
-            width="36"
-            height="36"
-            class="w-9 h-9 shrink-0 rounded-lg shadow-xs"
+            width="40"
+            height="40"
+            class="brand-mark w-10 h-10 shrink-0 rounded-xl"
             aria-hidden="true"
           />
           <span
             translate="no"
-            class="font-heading font-bold text-base sm:text-lg text-[#0F172A] truncate tracking-tight"
+            class="font-heading font-extrabold text-base sm:text-lg text-ink truncate tracking-tight"
           >
             Barraca do Junior
           </span>
@@ -99,42 +99,18 @@
           data-i18n-attr="aria-label:a11y.mainNavLabel"
           aria-label="Navegação principal"
         >
-          <a
-            href="#inicio"
-            class="touch-target inline-flex items-center px-3.5 rounded-lg text-sm font-semibold text-[#0F4C5C] bg-[#E6F4F6] transition-colors"
-            data-i18n="nav.home"
-          >
-            Início
-          </a>
-          <a
-            href="#cardapio"
-            class="touch-target inline-flex items-center px-3.5 rounded-lg text-sm font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F8FAFC] transition-colors"
-            data-i18n="nav.menu"
-          >
-            Cardápio
-          </a>
-          <a
-            href="#sobre"
-            class="touch-target inline-flex items-center px-3.5 rounded-lg text-sm font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F8FAFC] transition-colors"
-            data-i18n="nav.about"
-          >
-            Sobre
-          </a>
-          <a
-            href="/catalogo.html"
-            class="touch-target inline-flex items-center px-3.5 rounded-lg text-sm font-semibold text-[#475569] hover:text-[#0F172A] hover:bg-[#F8FAFC] transition-colors"
-            data-i18n="nav.fullCatalog"
-          >
-            Ver catálogo
-          </a>
+          <a href="#inicio" class="nav-link" aria-current="page" data-i18n="nav.home">Início</a>
+          <a href="#cardapio" class="nav-link" data-i18n="nav.menu">Cardápio</a>
+          <a href="#sobre" class="nav-link" data-i18n="nav.about">Sobre</a>
+          <a href="/catalogo.html" class="nav-link" data-i18n="nav.fullCatalog">Ver catálogo</a>
         </nav>
 
-        <div class="flex items-center gap-1.5 shrink-0">
+        <div class="flex items-center gap-2 shrink-0">
           <button
             type="button"
             data-pwa-install
             hidden
-            class="hidden sm:inline-flex touch-target items-center gap-1.5 px-3 rounded-lg border border-[#CBD5E1] bg-white hover:bg-[#F8FAFC] text-[#0F4C5C] text-xs font-semibold cursor-pointer transition-colors"
+            class="install-header-btn btn-secondary btn-compact"
           >
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
@@ -143,73 +119,37 @@
           </button>
 
           <div
-            class="inline-flex items-center p-0.5 rounded-xl bg-[#F1F5F9] border border-[#E2E8F0]"
+            class="lang-switch"
             role="group"
             data-i18n-attr="aria-label:a11y.languageSelectorLabel"
             aria-label="Seleção de idioma"
           >
-            <button
-              type="button"
-              class="lang-btn"
-              data-lang-option="pt-BR"
-              aria-pressed="true"
-              aria-label="Português (Brasil)"
-              title="Português (Brasil)"
-            >
-              <span aria-hidden="true">PT</span>
-            </button>
-            <button
-              type="button"
-              class="lang-btn"
-              data-lang-option="en"
-              aria-pressed="false"
-              aria-label="English"
-              title="English"
-            >
-              <span aria-hidden="true">EN</span>
-            </button>
-            <button
-              type="button"
-              class="lang-btn"
-              data-lang-option="es"
-              aria-pressed="false"
-              aria-label="Español"
-              title="Español"
-            >
-              <span aria-hidden="true">ES</span>
-            </button>
+            <button type="button" class="lang-btn" data-lang-option="pt-BR" aria-pressed="true" aria-label="Português (Brasil)" title="Português (Brasil)"><span aria-hidden="true">PT</span></button>
+            <button type="button" class="lang-btn" data-lang-option="en" aria-pressed="false" aria-label="English" title="English"><span aria-hidden="true">EN</span></button>
+            <button type="button" class="lang-btn" data-lang-option="es" aria-pressed="false" aria-label="Español" title="Español"><span aria-hidden="true">ES</span></button>
           </div>
         </div>
       </div>
 
       <nav
-        class="md:hidden border-t border-[#E2E8F0] px-2"
+        class="md:hidden border-t border-line/70 px-3 py-1"
         data-i18n-attr="aria-label:a11y.mainNavLabel"
         aria-label="Navegação principal"
       >
-        <div class="grid grid-cols-3 h-11 max-w-md mx-auto">
-          <a
-            href="#inicio"
-            class="touch-target flex items-center justify-center gap-1.5 text-xs font-semibold text-[#0F4C5C]"
-          >
+        <div class="grid grid-cols-3 gap-1 max-w-md mx-auto">
+          <a href="#inicio" class="mobile-nav-link" aria-current="page">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
             </svg>
             <span data-i18n="nav.home">Início</span>
           </a>
-          <a
-            href="#cardapio"
-            class="touch-target flex items-center justify-center gap-1.5 text-xs font-semibold text-[#475569] hover:text-[#0F172A]"
-          >
+          <a href="#cardapio" class="mobile-nav-link">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
             </svg>
             <span data-i18n="nav.menu">Cardápio</span>
           </a>
-          <a
-            href="#sobre"
-            class="touch-target flex items-center justify-center gap-1.5 text-xs font-semibold text-[#475569] hover:text-[#0F172A]"
-          >
+          <a href="#sobre" class="mobile-nav-link">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
@@ -234,9 +174,9 @@
 
     <main id="main-content" class="flex-1">
       <!-- Hero Section -->
-      <section id="inicio" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6 pb-8">
-        <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#0F4C5C] shadow-lg min-h-[420px] sm:min-h-[460px] flex items-end md:items-center">
-          <picture class="absolute inset-0 w-full h-full">
+      <section id="inicio" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-6 pb-6">
+        <div class="hero-card relative overflow-hidden rounded-[1.75rem] sm:rounded-[2.5rem] bg-brand-deep min-h-[600px] flex items-end md:items-center">
+          <picture class="absolute inset-x-0 top-0 h-[370px] sm:h-[440px] md:inset-0 md:h-full w-full">
             <source
               srcset="/assets/images/hero-pastel-800.webp 800w, /assets/images/hero-pastel.webp 1280w"
               sizes="(max-width: 768px) 100vw, 1152px"
@@ -250,36 +190,36 @@
               decoding="async"
               data-i18n-attr="alt:hero.imageAlt"
               alt="Cesta com pastéis dourados e salgados brasileiros servidos sobre mesa de madeira à beira do rio"
-              class="w-full h-full object-cover object-center"
+              class="hero-img w-full h-full object-cover object-center"
             />
           </picture>
 
-          <div class="hero-overlay absolute inset-0" aria-hidden="true"></div>
+          <div class="hero-overlay absolute inset-x-0 top-0 h-[370px] sm:h-[440px] md:inset-0 md:h-full" aria-hidden="true"></div>
 
-          <div class="relative z-10 w-full p-6 sm:p-10 lg:p-12 max-w-2xl text-white">
-            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/15 backdrop-blur-xs border border-white/25 text-xs sm:text-sm font-semibold tracking-wide mb-4">
-              <svg class="w-4 h-4 text-[#F59E0B]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <div class="hero-rise relative z-10 w-full px-6 pt-[280px] pb-8 sm:px-12 sm:pt-[340px] sm:pb-12 md:p-12 lg:p-16 max-w-2xl text-white">
+            <span class="glass-chip inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wide mb-5">
+              <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z" />
               </svg>
               <span data-i18n="hero.badge">Cardápio Digital na Praia</span>
             </span>
 
             <h1
-              class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.15] tracking-tight mb-3"
+              class="font-heading font-extrabold text-[2.125rem] sm:text-5xl lg:text-[3.5rem] leading-[1.08] tracking-tight mb-4 [text-shadow:0_2px_24px_rgba(7,43,54,0.35)]"
               data-i18n="hero.title"
             >
               Pastéis e salgados preparados para o seu dia de praia
             </h1>
 
             <p
-              class="text-base sm:text-lg text-slate-100 leading-relaxed mb-6 max-w-xl"
+              class="text-base sm:text-lg text-slate-100 leading-relaxed mb-7 max-w-xl"
               data-i18n="hero.subtitle"
             >
               Acesse o cardápio digital da Barraca do Junior direto do celular, no idioma de sua preferência, com praticidade para moradores e turistas.
             </p>
 
             <div class="flex flex-wrap items-center gap-3">
-              <a href="#cardapio" class="btn-primary shadow-md">
+              <a href="#cardapio" class="btn-primary">
                 <span data-i18n="hero.ctaMenu">Explorar cardápio</span>
                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -297,30 +237,37 @@
               </a>
             </div>
           </div>
+
+          <!-- Selo trilíngue (telas grandes) -->
+          <div class="glass-chip hidden lg:flex absolute right-10 bottom-10 z-10 items-center gap-3 rounded-2xl pl-3 pr-5 py-3">
+            <span class="flex -space-x-1.5" aria-hidden="true">
+              <span class="grid place-items-center w-9 h-9 rounded-full bg-white text-brand text-[11px] font-extrabold ring-2 ring-brand-deep">PT</span>
+              <span class="grid place-items-center w-9 h-9 rounded-full bg-gold text-brand-deep text-[11px] font-extrabold ring-2 ring-brand-deep">EN</span>
+              <span class="grid place-items-center w-9 h-9 rounded-full bg-sea text-brand-deep text-[11px] font-extrabold ring-2 ring-brand-deep">ES</span>
+            </span>
+            <span class="text-sm font-bold leading-tight" data-i18n="about.highlights.multilingualTitle">Atendimento sem barreiras</span>
+          </div>
         </div>
       </section>
 
       <!-- Seção de Cardápio (Preparada para receber produtos com tradução individual) -->
       <section
         id="cardapio"
-        class="reveal-section max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12"
+        class="reveal-section max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-8 sm:pb-12"
       >
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-          <div>
-            <p
-              class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0F4C5C] mb-1"
-              data-i18n="catalog.eyebrow"
-            >
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-8">
+          <div class="max-w-2xl">
+            <p class="eyebrow mb-3" data-i18n="catalog.eyebrow">
               Cardápio Digital
             </p>
             <h2
-              class="font-heading font-bold text-2xl sm:text-3xl text-[#0F172A]"
+              class="font-heading font-extrabold text-3xl sm:text-4xl text-ink leading-tight"
               data-i18n="catalog.title"
             >
               Nossos Pastéis e Salgados
             </h2>
             <p
-              class="text-base text-[#475569] mt-1.5 max-w-2xl"
+              class="text-base sm:text-lg text-body mt-2.5 leading-relaxed"
               data-i18n="catalog.subtitle"
             >
               Estrutura pronta para exibir sabores, ingredientes, fotos e valores atualizados em cada idioma.
@@ -332,7 +279,7 @@
             class="btn-secondary shrink-0 self-start sm:self-auto"
           >
             <span data-i18n="catalog.openDedicatedPage">Abrir página do catálogo</span>
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
             </svg>
           </a>
@@ -342,37 +289,39 @@
         <div
           id="catalog-mount"
           hidden
-          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"
         ></div>
 
         <!-- Estado inicial honesto da Etapa 1 (sem produtos ou preços inventados) -->
         <div
           id="catalog-empty-state"
-          class="app-card p-6 sm:p-8 bg-white border border-[#E2E8F0]"
+          class="app-card empty-state p-6 sm:p-10"
         >
-          <div class="flex flex-col sm:flex-row sm:items-start gap-5">
-            <div class="w-12 h-12 rounded-2xl bg-[#FFF3EB] text-[#9A3412] flex items-center justify-center shrink-0">
-              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+          <div class="relative flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-8">
+            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-white shadow-[0_12px_28px_-12px_rgba(15,76,92,0.35)] grid place-items-center shrink-0 -rotate-3">
+              <svg class="w-12 h-12 sm:w-14 sm:h-14" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M10 46C15 42 21 42 26 46C31 50 37 50 42 46C45.5 43.2 48.5 43 54 44.4" stroke="#5EEAD4" stroke-width="3.2" stroke-linecap="round"/>
+                <rect x="14" y="12" width="32" height="26" rx="6" transform="rotate(-7 14 12)" fill="#F59E0B" stroke="#FEF3C7" stroke-width="2.6"/>
+                <path d="M20 22L42 19.2" stroke="#9A3412" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3 4"/>
               </svg>
             </div>
-            <div class="space-y-2 min-w-0">
+            <div class="space-y-3 min-w-0">
               <span
-                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E6F4F6] text-[#0F4C5C]"
+                class="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold bg-accent-soft text-accent-hover"
                 data-i18n="catalog.emptyBadge"
               >
                 Em preparação
               </span>
               <h3
-                class="font-heading font-bold text-xl text-[#0F172A]"
+                class="font-heading font-extrabold text-2xl sm:text-3xl text-ink"
                 data-i18n="catalog.emptyTitle"
               >
                 Cardápio em atualização
               </h3>
-              <p class="text-base text-[#475569] leading-relaxed" data-i18n="catalog.emptyDescription">
+              <p class="text-base text-body leading-relaxed max-w-2xl" data-i18n="catalog.emptyDescription">
                 Os produtos, descrições, ingredientes e preços reais da Barraca do Junior serão adicionados na próxima etapa do projeto.
               </p>
-              <p class="text-sm text-[#475569]" data-i18n="catalog.emptyHint">
+              <p class="text-sm text-muted max-w-2xl" data-i18n="catalog.emptyHint">
                 Esta área já está preparada para receber os cards de produtos com tradução individual em Português, Inglês e Espanhol.
               </p>
             </div>
@@ -382,7 +331,7 @@
         <!-- Template declarativo para renderização modular dos cards nas próximas etapas -->
         <template id="product-card-template">
           <article class="app-card app-card-interactive overflow-hidden flex flex-col">
-            <div class="aspect-[16/10] w-full bg-[#F1F5F9] overflow-hidden">
+            <div class="aspect-[16/10] w-full bg-bg-cool overflow-hidden">
               <img
                 data-product-image
                 src=""
@@ -394,145 +343,143 @@
                 class="w-full h-full object-cover"
               />
             </div>
-            <div class="p-5 flex-1 flex flex-col gap-2">
+            <div class="p-5 sm:p-6 flex-1 flex flex-col gap-2.5">
               <div class="flex items-start justify-between gap-3">
-                <h3 data-product-name class="font-heading font-bold text-lg text-[#0F172A] leading-snug"></h3>
-                <span data-product-price class="tabular-nums font-bold text-lg text-[#C2410C] shrink-0"></span>
+                <h3 data-product-name class="font-heading font-extrabold text-lg sm:text-xl text-ink leading-snug"></h3>
+                <span data-product-price class="price-tag tabular-nums text-base shrink-0"></span>
               </div>
-              <p data-product-description class="text-sm sm:text-base text-[#475569] leading-relaxed"></p>
-              <p data-product-ingredients class="text-xs sm:text-sm text-[#475569] pt-1"></p>
-              <p data-product-commercial-info class="text-xs font-semibold text-[#0F4C5C] mt-auto pt-2"></p>
+              <p data-product-description class="text-sm sm:text-base text-body leading-relaxed"></p>
+              <p data-product-ingredients class="text-xs sm:text-sm text-muted pt-1"></p>
+              <p data-product-commercial-info class="text-xs font-bold text-brand mt-auto pt-2"></p>
             </div>
           </article>
         </template>
       </section>
 
       <!-- Seção Sobre & Diferenciais -->
-      <section
-        id="sobre"
-        class="reveal-section max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12"
-      >
-        <div class="mb-7 max-w-2xl">
-          <p
-            class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#0F4C5C] mb-1"
-            data-i18n="about.eyebrow"
-          >
-            Sobre o Atendimento
-          </p>
-          <h2
-            class="font-heading font-bold text-2xl sm:text-3xl text-[#0F172A]"
-            data-i18n="about.title"
-          >
-            Praticidade à beira do rio em três idiomas
-          </h2>
-          <p class="text-base text-[#475569] mt-2 leading-relaxed" data-i18n="about.description">
-            A Barraca do Junior reúne a tradição dos pastéis e salgados na praia de rio com um cardápio digital pensado para funcionar como aplicativo no seu celular.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-          <article class="app-card p-5 sm:p-6 flex flex-col gap-3">
-            <div class="w-11 h-11 rounded-xl bg-[#E6F4F6] text-[#0F4C5C] flex items-center justify-center">
-              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
-              </svg>
-            </div>
-            <h3
-              class="font-heading font-bold text-lg text-[#0F172A]"
-              data-i18n="about.highlights.beachTitle"
-            >
-              Clima de praia de rio e agilidade
-            </h3>
-            <p
-              class="text-base text-[#475569] leading-relaxed"
-              data-i18n="about.highlights.beachBody"
-            >
-              Visual limpo, alto contraste para leitura ao ar livre e navegação confortável com uma só mão.
+      <section id="sobre" class="reveal-section about-band mt-6 sm:mt-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-24 sm:pb-32">
+          <div class="mb-9 sm:mb-12 max-w-3xl">
+            <p class="eyebrow mb-3" data-i18n="about.eyebrow">
+              Sobre o Atendimento
             </p>
-          </article>
-
-          <article class="app-card p-5 sm:p-6 flex flex-col gap-3">
-            <div class="w-11 h-11 rounded-xl bg-[#FFF3EB] text-[#9A3412] flex items-center justify-center">
-              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
-              </svg>
-            </div>
-            <h3
-              class="font-heading font-bold text-lg text-[#0F172A]"
-              data-i18n="about.highlights.multilingualTitle"
+            <h2
+              class="font-heading font-extrabold text-3xl sm:text-4xl text-ink leading-tight"
+              data-i18n="about.title"
             >
-              Atendimento sem barreiras
-            </h3>
-            <p
-              class="text-base text-[#475569] leading-relaxed"
-              data-i18n="about.highlights.multilingualBody"
-            >
-              Interface preparada em Português, Inglês e Espanhol para receber clientes brasileiros e turistas estrangeiros.
+              Praticidade à beira do rio em três idiomas
+            </h2>
+            <p class="text-base sm:text-lg text-body mt-3 leading-relaxed" data-i18n="about.description">
+              A Barraca do Junior reúne a tradição dos pastéis e salgados na praia de rio com um cardápio digital pensado para funcionar como aplicativo no seu celular.
             </p>
-          </article>
+          </div>
 
-          <article class="app-card p-5 sm:p-6 flex flex-col gap-3">
-            <div class="w-11 h-11 rounded-xl bg-[#E6F4F6] text-[#0F4C5C] flex items-center justify-center">
-              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-              </svg>
-            </div>
-            <h3
-              class="font-heading font-bold text-lg text-[#0F172A]"
-              data-i18n="about.highlights.appTitle"
-            >
-              Experiência de aplicativo
-            </h3>
-            <p
-              class="text-base text-[#475569] leading-relaxed"
-              data-i18n="about.highlights.appBody"
-            >
-              Carregamento leve em redes móveis, pronto para adicionar à tela inicial do Android ou iOS.
-            </p>
-          </article>
+          <div class="stagger grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+            <article class="app-card feature-card p-6 sm:p-7 flex flex-col gap-4">
+              <span class="card-index" aria-hidden="true">01</span>
+              <div class="icon-tile icon-tile--brand">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                </svg>
+              </div>
+              <h3
+                class="font-heading font-extrabold text-xl text-ink"
+                data-i18n="about.highlights.beachTitle"
+              >
+                Clima de praia de rio e agilidade
+              </h3>
+              <p
+                class="text-base text-body leading-relaxed"
+                data-i18n="about.highlights.beachBody"
+              >
+                Visual limpo, alto contraste para leitura ao ar livre e navegação confortável com uma só mão.
+              </p>
+            </article>
+
+            <article class="app-card feature-card p-6 sm:p-7 flex flex-col gap-4">
+              <span class="card-index" aria-hidden="true">02</span>
+              <div class="icon-tile icon-tile--accent">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                </svg>
+              </div>
+              <h3
+                class="font-heading font-extrabold text-xl text-ink"
+                data-i18n="about.highlights.multilingualTitle"
+              >
+                Atendimento sem barreiras
+              </h3>
+              <p
+                class="text-base text-body leading-relaxed"
+                data-i18n="about.highlights.multilingualBody"
+              >
+                Interface preparada em Português, Inglês e Espanhol para receber clientes brasileiros e turistas estrangeiros.
+              </p>
+            </article>
+
+            <article class="app-card feature-card p-6 sm:p-7 flex flex-col gap-4">
+              <span class="card-index" aria-hidden="true">03</span>
+              <div class="icon-tile icon-tile--brand">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3
+                class="font-heading font-extrabold text-xl text-ink"
+                data-i18n="about.highlights.appTitle"
+              >
+                Experiência de aplicativo
+              </h3>
+              <p
+                class="text-base text-body leading-relaxed"
+                data-i18n="about.highlights.appBody"
+              >
+                Carregamento leve em redes móveis, pronto para adicionar à tela inicial do Android ou iOS.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
     </main>
 
-    <!-- Rodapé Compacto -->
-    <footer class="bg-white border-t border-[#E2E8F0] mt-8">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-[#E2E8F0]">
-          <div class="space-y-2 max-w-md">
-            <div class="flex items-center gap-2.5">
+    <!-- Rodapé -->
+    <footer class="site-footer">
+      <svg
+        class="absolute left-0 bottom-[calc(100%-1px)] w-full h-8 sm:h-14 text-[#0B3F4D]"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path fill="currentColor" d="M0 44C180 8 360 8 540 36C720 64 900 72 1080 44C1210 24 1330 18 1440 34V80H0Z" />
+      </svg>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8">
+        <div class="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr] pb-8 border-b border-white/10">
+          <div class="space-y-4 max-w-md">
+            <div class="flex items-center gap-3">
               <img
                 src="/assets/icons/favicon.svg"
                 alt=""
-                width="32"
-                height="32"
-                class="w-8 h-8 rounded-lg"
+                width="40"
+                height="40"
+                class="w-10 h-10 rounded-xl"
                 aria-hidden="true"
               />
-              <span translate="no" class="font-heading font-bold text-lg text-[#0F172A]">
+              <span translate="no" class="font-heading font-extrabold text-xl text-white">
                 Barraca do Junior
               </span>
             </div>
-            <p class="text-sm text-[#475569]" data-i18n="footer.tagline">
+            <p class="text-sm leading-relaxed" data-i18n="footer.tagline">
               Pastéis e salgados na praia — Cardápio digital trilíngue.
             </p>
-            <p class="text-xs text-[#475569]" data-i18n="pwa.offlineNote">
+            <p class="text-xs text-[#9CC3CB]" data-i18n="pwa.offlineNote">
               Interface disponível offline após o primeiro acesso.
             </p>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-3">
-            <a
-              href="/catalogo.html"
-              class="touch-target inline-flex items-center px-4 py-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] hover:bg-[#E6F4F6] text-sm font-semibold text-[#0F4C5C] transition-colors"
-              data-i18n="nav.fullCatalog"
-            >
-              Ver catálogo
-            </a>
             <button
               type="button"
               data-pwa-install
               hidden
-              class="touch-target inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0F4C5C] hover:bg-[#0A3642] text-white text-sm font-semibold cursor-pointer transition-colors"
+              class="btn-primary btn-compact"
             >
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
@@ -540,10 +487,34 @@
               <span data-i18n="pwa.installAction">Adicionar à tela inicial</span>
             </button>
           </div>
+
+          <nav data-i18n-attr="aria-label:footer.navTitle" aria-label="Navegação">
+            <p class="text-xs font-extrabold uppercase tracking-[0.16em] text-white mb-2" data-i18n="footer.navTitle">Navegação</p>
+            <ul class="flex flex-col">
+              <li><a href="#inicio" class="footer-link" data-i18n="nav.home">Início</a></li>
+              <li><a href="#cardapio" class="footer-link" data-i18n="nav.menu">Cardápio</a></li>
+              <li><a href="#sobre" class="footer-link" data-i18n="nav.about">Sobre</a></li>
+              <li><a href="/catalogo.html" class="footer-link" data-i18n="nav.fullCatalog">Ver catálogo</a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-[0.16em] text-white mb-3" data-i18n="footer.languagesTitle">Idioma</p>
+            <div
+              class="lang-switch lang-switch--dark"
+              role="group"
+              data-i18n-attr="aria-label:a11y.languageSelectorLabel"
+              aria-label="Seleção de idioma"
+            >
+              <button type="button" class="lang-btn" data-lang-option="pt-BR" aria-pressed="true" aria-label="Português (Brasil)" title="Português (Brasil)"><span aria-hidden="true">PT</span></button>
+            <button type="button" class="lang-btn" data-lang-option="en" aria-pressed="false" aria-label="English" title="English"><span aria-hidden="true">EN</span></button>
+            <button type="button" class="lang-btn" data-lang-option="es" aria-pressed="false" aria-label="Español" title="Español"><span aria-hidden="true">ES</span></button>
+            </div>
+          </div>
         </div>
 
-        <div class="pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#475569]">
-          <p translate="no" class="font-semibold text-[#0F172A]">Barraca do Junior</p>
+        <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#9CC3CB]">
+          <p translate="no" class="font-bold text-white">Barraca do Junior</p>
           <p data-i18n="footer.stageNote">
             Etapa 1: estrutura visual, identidade, navegação e sistema multilíngue.
           </p>
@@ -560,15 +531,22 @@
       aria-modal="true"
       aria-labelledby="ios-modal-title"
     >
-      <div class="bg-white rounded-2xl border border-[#E2E8F0] shadow-xl max-w-sm w-full p-6 space-y-4">
+      <div class="modal-panel bg-white rounded-[1.75rem] border border-line shadow-2xl max-w-sm w-full p-6 space-y-5">
         <div class="flex items-start justify-between gap-3">
-          <h2 id="ios-modal-title" class="font-heading font-bold text-lg text-[#0F172A]" data-i18n="pwa.iosTitle">
-            Adicionar à Tela de Início (iOS)
-          </h2>
+          <div class="flex items-center gap-3">
+            <span class="icon-tile icon-tile--brand w-11! h-11! shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+            </span>
+            <h2 id="ios-modal-title" class="font-heading font-extrabold text-lg text-ink leading-snug" data-i18n="pwa.iosTitle">
+              Adicionar à Tela de Início (iOS)
+            </h2>
+          </div>
           <button
             type="button"
             data-ios-modal-close
-            class="touch-target inline-flex items-center justify-center rounded-lg text-[#475569] hover:bg-[#F1F5F9] cursor-pointer"
+            class="touch-target inline-flex items-center justify-center rounded-full text-body hover:bg-bg-cool cursor-pointer -mr-2 -mt-1"
             data-i18n-attr="aria-label:pwa.iosClose"
             aria-label="Entendi"
           >
@@ -577,7 +555,7 @@
             </svg>
           </button>
         </div>
-        <ol class="space-y-3 text-sm text-[#475569] list-decimal pl-5">
+        <ol class="space-y-3 text-sm text-body list-decimal marker:font-extrabold marker:text-accent pl-5">
           <li data-i18n="pwa.iosStep1">Toque no botão Compartilhar na barra inferior do Safari.</li>
           <li data-i18n="pwa.iosStep2">Role as opções e selecione “Adicionar à Tela de Início”.</li>
         </ol>

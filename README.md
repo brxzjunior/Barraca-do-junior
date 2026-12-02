@@ -11,7 +11,7 @@ O projeto foi concebido para uso direto no celular à beira do rio, priorizando 
 ### Principais Características
 
 - **Identidade Visual de Praia de Rio (Regra 60-30-10)**
-  - **60% Base Neutra:** fundos claros (`#FFFFFF` e `#F8FAFC`) para leitura limpa e alto contraste.
+  - **60% Base Neutra:** fundos claros (`#FFFFFF` e `#FAF8F4` areia clara) para leitura limpa e alto contraste.
   - **30% Estrutura Secundária:** azul-petróleo fluvial (`#0F4C5C`) inspirado nas águas do rio para identidade institucional e elementos estruturais.
   - **10% Ação e Destaque:** laranja dourado (`#C2410C` / `#9A3412`) para botões principais, destaques e preços.
   - **Tipografia:** `Outfit` nos títulos e `Plus Jakarta Sans` no corpo de texto (mínimo de `16px` no mobile).

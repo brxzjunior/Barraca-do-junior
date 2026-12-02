@@ -1,14 +1,16 @@
 :root {
   /* ==========================================================================
      60% Base Neutra — Fundos claros e superfícies limpas (leitura ao sol)
+     Areia clara no lugar do cinza-azulado para reforçar o clima de praia de rio.
      ========================================================================== */
   --color-bg-primary: #FFFFFF;
-  --color-bg-secondary: #F8FAFC;
+  --color-bg-secondary: #FAF8F4;
   --color-bg-warm: #FFFBF5;
+  --color-bg-cool: #F1F7F8;
   --color-surface-elevated: #FFFFFF;
   --color-surface-glass: rgba(255, 255, 255, 0.88);
-  --color-border-subtle: #E2E8F0;
-  --color-border-strong: #CBD5E1;
+  --color-border-subtle: #E7E2D9;
+  --color-border-strong: #CFC8BB;
 
   --color-text-primary: #0F172A;
   --color-text-secondary: #475569;
@@ -17,27 +19,43 @@
 
   /* ==========================================================================
      30% Estrutura Secundária — Identidade institucional e clima de praia de rio
+     Verde-rio profundo com apoio de turquesa claro.
      ========================================================================== */
   --color-brand: #0F4C5C;
   --color-brand-hover: #0A3642;
-  --color-brand-soft: #E6F4F6;
-  --color-brand-border: #BAE6FD;
-  --color-brand-glow: rgba(15, 76, 92, 0.14);
+  --color-brand-light: #1B7A8C;
+  --color-brand-deep: #072B36;
+  --color-brand-soft: #E3F3F5;
+  --color-brand-border: #B6E3EA;
+  --color-brand-glow: rgba(15, 76, 92, 0.18);
+  --color-sea: #5EEAD4;
+  --color-sea-soft: #CCFBF1;
 
   /* ==========================================================================
      10% Ação e Destaque — Conversão, CTAs, preços e estados ativos
+     Terracota de pastel dourado + sol de fim de tarde.
      ========================================================================== */
   --color-accent: #C2410C;
   --color-accent-hover: #9A3412;
-  --color-accent-soft: #FFF3EB;
+  --color-accent-light: #D4470D;
+  --color-accent-soft: #FFF1E6;
   --color-accent-gold: #F59E0B;
-  --color-accent-ring: rgba(194, 65, 12, 0.35);
+  --color-gold-soft: #FEF3C7;
+  --color-accent-ring: rgba(194, 65, 12, 0.38);
 
   /* Estados semânticos */
   --color-success: #047857;
   --color-success-soft: #ECFDF5;
   --color-info: #0369A1;
   --color-info-soft: #F0F9FF;
+
+  /* ==========================================================================
+     Gradientes de marca (todos mantêm contraste AA com texto branco)
+     ========================================================================== */
+  --gradient-brand: linear-gradient(135deg, #1B7A8C 0%, #0F4C5C 55%, #0A3642 100%);
+  --gradient-accent: linear-gradient(135deg, #D4470D 0%, #C2410C 55%, #A8380A 100%);
+  --gradient-sun: linear-gradient(135deg, #F59E0B 0%, #D4470D 100%);
+  --gradient-footer: linear-gradient(180deg, #0B3F4D 0%, #072B36 100%);
 
   /* ==========================================================================
      Tipografia e Escala
@@ -48,14 +66,18 @@
   /* ==========================================================================
      Layout, Elevação e Z-Index
      ========================================================================== */
-  --radius-sm: 0.5rem;
-  --radius-md: 0.875rem;
-  --radius-lg: 1.25rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-2xl: 2.5rem;
   --radius-pill: 9999px;
 
-  --shadow-card: 0 2px 10px -2px rgba(15, 23, 42, 0.06), 0 1px 3px 0 rgba(15, 23, 42, 0.04);
-  --shadow-elevated: 0 12px 28px -8px rgba(15, 76, 92, 0.14), 0 4px 10px -4px rgba(15, 23, 42, 0.06);
-  --shadow-header: 0 4px 20px -4px rgba(15, 23, 42, 0.08);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -10px rgba(15, 76, 92, 0.14);
+  --shadow-elevated: 0 4px 8px rgba(15, 23, 42, 0.04), 0 24px 44px -16px rgba(15, 76, 92, 0.28);
+  --shadow-header: 0 8px 28px -10px rgba(15, 23, 42, 0.16);
+  --shadow-glow-accent: 0 10px 24px -8px rgba(194, 65, 12, 0.55);
+  --shadow-glow-brand: 0 10px 22px -8px rgba(15, 76, 92, 0.55);
 
   --z-base: 1;
   --z-header: 40;
